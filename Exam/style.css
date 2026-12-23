@@ -1,0 +1,50 @@
+*{
+	background-color: lightgray;
+
+}
+
+
+h1{
+	color:darkblue;
+	text-decoration: underline;
+	text-align: center;
+}
+
+
+form{
+	width:200px;
+	padding:100px;
+	margin:100px;
+	border:20px;
+	border-radius:5px;
+	background-color:skyblue;
+	align-content: center;
+	color:black;
+	font-size:10px;
+	text-align: center;
+	box-align: center;
+}
+
+button {
+  background-color: steelblue;
+  border-radius: 20%;
+  color: white;
+  padding: 10px 22px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: yellow;
+  font-size: 18px;
+}
+
+/*.card{
+	border: steelblue;
+	padding: 20px 30px;
+	display: flex;
+	background:white;
+}*/
